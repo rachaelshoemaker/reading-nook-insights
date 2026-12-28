@@ -28,3 +28,5 @@ print(status_counts)
 
 print("\nMost frequently listed authors:")
 print(author_counts.head(5))
+
+Add initial book collection analysis
