@@ -1,0 +1,23 @@
+READING NOOK INSIGHTS REPORT
+===================================
+
+Total books analyzed: 10
+Average book length: 481.8 pages
+
+BOOKS BY READING STATUS
+-------------------------
+Have Read: 6
+To Be Read: 4
+
+MOST FREQUENTLY LISTED AUTHORS
+------------------------------
+Rebecca Yarros: 2 books
+Holly Black: 2 books
+Carissa Broadbent: 2 books
+Sarah J Maas: 1 book
+Deborah Harkness: 1 book
+
+COLLECTION HIGHLIGHTS
+----------------------
+Most frequently listed author(s): Rebecca Yarros, Holly Black, Carissa Broadbent
+Each appears 2 times.
